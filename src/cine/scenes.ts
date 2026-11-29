@@ -1,7 +1,7 @@
 import type { StaticImageData } from "next/image";
-import hero from "../../public/photos/hero-sillones-mar.jpg";
+import hero from "../../public/photos/vista-mar-nubes.jpg";
 import playa from "../../public/photos/vista-playa-palmeras.jpg";
-import mar from "../../public/photos/vista-mar-nubes.jpg";
+import mar from "../../public/photos/hero-sillones-mar.jpg";
 import deck from "../../public/photos/deck-aereo.jpg";
 import noche from "../../public/photos/noche-arcos-luna.jpg";
 
@@ -17,9 +17,9 @@ export type Scene = {
 
 /** Una escena del escenario fijo por capítulo cinemático (0–4). Los capítulos 5+ usan el lavado marino. */
 export const SCENES: Scene[] = [
-  { img: hero, pos: ["50% 52%", "50% 55%", "50% 58%"], depth: false, wash: 0.02 },
+  { img: hero, pos: ["50% 45%", "55% 50%", "58% 50%"], depth: true, wash: 0.02 },
   { img: playa, pos: ["50% 62%", "58% 60%", "62% 60%"], depth: true, wash: 0.1 },
-  { img: mar, pos: ["50% 62%", "50% 60%", "55% 60%"], depth: false, wash: 0.1 },
+  { img: mar, pos: ["50% 60%", "50% 60%", "50% 62%"], depth: false, wash: 0.1 },
   { img: deck, pos: ["50% 55%", "50% 55%", "45% 55%"], depth: true, wash: 0.12 },
   { img: noche, pos: ["30% 65%", "44% 60%", "44% 60%"], depth: true, wash: 0.1 },
 ];
