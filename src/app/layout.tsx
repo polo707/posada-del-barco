@@ -9,7 +9,7 @@ import "./styles/posada.css";
 import { LangProvider } from "@/i18n/LangProvider";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://posada-del-barco.vercel.app"),
+  metadataBase: new URL("https://posadadelbarco-lapedrera.vercel.app"),
   title: "Posada del Barco · Hotel frente al mar en La Pedrera, Rocha",
   description:
     "19 habitaciones a una cuadra de Playa del Barco, en La Pedrera, Rocha, Uruguay. Desayuno casero frente al mar, restaurante, bar La Tasca y eventos. Reservá directo por WhatsApp, sin comisiones.",

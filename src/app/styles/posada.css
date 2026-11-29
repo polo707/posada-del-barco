@@ -70,3 +70,15 @@
   .wa-float__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 @media (min-width: 821px) { .wa-float { right: 84px; } }
+
+/* Cabecera en celulares: "Posada" chico arriba y "del Barco" en una sola línea */
+.site-header__name { white-space: nowrap; }
+@media (max-width: 560px) {
+  .site-header__name { display: grid; gap: 3px; font-size: 20px; line-height: 1; }
+  .site-header__name-a { font: 600 9px/1 var(--font-body); letter-spacing: .26em; text-transform: uppercase; opacity: .78; }
+  .site-header__mark { gap: 10px; }
+  .site-header__seal { width: 32px; height: 32px; font-size: 22px; }
+  .reserve-button__label { white-space: nowrap; }
+  .hero-copy__actions .reserve-button { letter-spacing: .1em; padding-left: 20px; }
+}
+@media (max-width: 370px) { .site-header__lang button { min-width: 26px; } }

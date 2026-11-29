@@ -18,7 +18,7 @@ export function SiteHeader() {
       <header className={`site-header${scrolled ? " is-scrolled" : ""} site-header--${tone}`}>
         <a href="#top" className="site-header__mark" aria-label="Posada del Barco">
           <span className="site-header__seal" aria-hidden="true">B</span>
-          <span className="site-header__name">Posada del Barco</span>
+          <span className="site-header__name"><span className="site-header__name-a">Posada </span>del Barco</span>
           <span className="site-header__place">La Pedrera</span>
         </a>
         <nav className="site-header__nav" aria-label={d.nav.menu}>
