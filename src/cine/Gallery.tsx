@@ -11,40 +11,40 @@ import marNubes from "../../public/photos/vista-mar-nubes.jpg";
 import playaPalmeras from "../../public/photos/vista-playa-palmeras.jpg";
 import playa from "../../public/photos/playa-del-barco.jpg";
 import heroDeck from "../../public/photos/hero-deck-mar.jpg";
+import sillonesMar from "../../public/photos/hero-sillones-mar.jpg";
 import deckAereo from "../../public/photos/deck-aereo.jpg";
+import deckDia from "../../public/photos/deck-sillones-dia.jpg";
+import balinesa from "../../public/photos/cama-balinesa.jpg";
 import livingMar from "../../public/photos/living-deck-mar.jpg";
 import desayuno from "../../public/photos/desayuno-terraza.jpg";
-import porches from "../../public/photos/fachada-porches.jpg";
-import guirnaldas from "../../public/photos/noche-estrellas-guirnaldas.jpg";
+import guirnaldas from "../../public/photos/noche-deck-guirnaldas.jpg";
 import arcosLuna from "../../public/photos/noche-arcos-luna.jpg";
 import deckLuna from "../../public/photos/noche-deck-luna.jpg";
-import banco from "../../public/photos/noche-estrellas-banco.jpg";
 import tasca from "../../public/photos/la-tasca.jpg";
 import lobby from "../../public/photos/lobby-chimenea.jpg";
 import camas from "../../public/photos/habitacion-camas.jpg";
-import ventanal from "../../public/photos/habitacion-ventanal.jpg";
 
 type Cat = "mar" | "deck" | "noche" | "casa";
 type Photo = { id: string; img: StaticImageData; cat: Cat };
 
 const PHOTOS: Photo[] = [
-  { id: "hero-deck-mar", img: heroDeck, cat: "mar" },
-  { id: "deck-aereo", img: deckAereo, cat: "deck" },
-  { id: "noche-arcos-luna", img: arcosLuna, cat: "noche" },
+  { id: "noche-deck-guirnaldas", img: guirnaldas, cat: "noche" },
+  { id: "deck-sillones-dia", img: deckDia, cat: "deck" },
   { id: "vista-panoramica", img: panoramica, cat: "mar" },
   { id: "la-tasca", img: tasca, cat: "casa" },
-  { id: "desayuno-terraza", img: desayuno, cat: "deck" },
+  { id: "cama-balinesa", img: balinesa, cat: "deck" },
   { id: "playa-del-barco", img: playa, cat: "mar" },
-  { id: "noche-estrellas-guirnaldas", img: guirnaldas, cat: "noche" },
+  { id: "desayuno-terraza", img: desayuno, cat: "deck" },
+  { id: "noche-arcos-luna", img: arcosLuna, cat: "noche" },
   { id: "lobby-chimenea", img: lobby, cat: "casa" },
-  { id: "living-deck-mar", img: livingMar, cat: "deck" },
+  { id: "hero-deck-mar", img: heroDeck, cat: "mar" },
+  { id: "deck-aereo", img: deckAereo, cat: "deck" },
   { id: "vista-mar-nubes", img: marNubes, cat: "mar" },
-  { id: "habitacion-camas", img: camas, cat: "casa" },
   { id: "noche-deck-luna", img: deckLuna, cat: "noche" },
+  { id: "living-deck-mar", img: livingMar, cat: "deck" },
+  { id: "habitacion-camas", img: camas, cat: "casa" },
   { id: "vista-playa-palmeras", img: playaPalmeras, cat: "mar" },
-  { id: "fachada-porches", img: porches, cat: "deck" },
-  { id: "habitacion-ventanal", img: ventanal, cat: "casa" },
-  { id: "noche-estrellas-banco", img: banco, cat: "noche" },
+  { id: "hero-sillones-mar", img: sillonesMar, cat: "mar" },
 ];
 
 const TABS = ["all", "mar", "deck", "noche", "casa"] as const;

@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { useLang } from "@/i18n/LangProvider";
 import { refreshCine } from "./scroll";
+import Image from "next/image";
+import logo from "../../public/logo.png";
 
 const DESKTOP = "(min-width: 821px) and (pointer: fine)";
 
@@ -64,7 +66,7 @@ export function Loader() {
           <circle cx="60" cy="60" r="56" />
           <circle cx="60" cy="60" r="56" className="loader__ring-fill" style={{ strokeDashoffset: 352 - (352 * pct) / 100 }} />
         </svg>
-        <span className="loader__glyph">B</span>
+        <Image src={logo} alt="" width={84} height={84} className="loader__logo" priority />
       </div>
       <p className="loader__text">{c.loader}</p>
       <div className="loader__bar" aria-hidden="true">

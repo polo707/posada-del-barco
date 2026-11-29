@@ -5,11 +5,11 @@ import { useLang } from "@/i18n/LangProvider";
 import { INSTAGRAM_URL } from "@/config/site";
 
 import habitaciones from "../../public/photos/habitacion-camas.jpg";
-import terraza from "../../public/photos/deck-aereo.jpg";
+import terraza from "../../public/photos/deck-sillones-dia.jpg";
 import restaurante from "../../public/photos/desayuno-terraza.jpg";
 import tasca from "../../public/photos/la-tasca.jpg";
 import lobby from "../../public/photos/lobby-chimenea.jpg";
-import jardin from "../../public/photos/noche-arcos-luna.jpg";
+import jardin from "../../public/photos/cama-balinesa.jpg";
 
 const THUMBS: Record<string, StaticImageData> = { habitaciones, terraza, restaurante, tasca, lobby, jardin };
 

@@ -6,7 +6,7 @@ import { waLink } from "@/lib/booking";
 import { Reveal } from "@/components/motion/Reveal";
 import { IconArrow, pad2 } from "./shared";
 
-import fotoEvento from "../../../public/photos/noche-arcos-luna.jpg";
+import fotoEvento from "../../../public/photos/noche-deck-guirnaldas.jpg";
 
 /**
  * Eventos y casamientos: foto de la terraza de noche, dos cifras (sentados / total),

@@ -3,6 +3,7 @@
 import { Fragment } from "react";
 import { useLang } from "@/i18n/LangProvider";
 import { useData } from "@/lib/store";
+import { money } from "@/lib/pricing";
 import { ReserveButton } from "./ReserveButton";
 
 /** Capítulos cinemáticos 0–4: cada uno es alto (scroll) con un marco de texto sticky sobre el escenario. */
@@ -81,7 +82,7 @@ export function Chapters() {
                   <span className="chapter__list-name">{d.rooms.names[r.id]}</span>
                   <span className="chapter__list-meta">{d.rooms.capacity(r.capacity)}</span>
                   <span className="chapter__list-price">
-                    {c.roomsCh.from} USD {r.rate} <small>{c.roomsCh.night}</small>
+                    {c.roomsCh.from} {money(r.rate, lang)} <small>{c.roomsCh.night}</small>
                   </span>
                 </li>
               ))}

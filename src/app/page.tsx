@@ -18,6 +18,7 @@ const JSON_LD = {
   description: "Posada frente al mar con 19 habitaciones, restaurante, bar La Tasca y espacio para eventos, a una cuadra de Playa del Barco en La Pedrera, Rocha.",
   url: SITE_URL,
   image: `${SITE_URL}/og.jpg`,
+  logo: `${SITE_URL}/logo.png`,
   telephone: "+598 4479 2028",
   email: EMAIL,
   address: {
@@ -33,8 +34,8 @@ const JSON_LD = {
   checkoutTime: "11:00",
   numberOfRooms: 19,
   petsAllowed: false,
-  priceRange: "USD 80 – 130",
-  amenityFeature: ["Desayuno incluido", "Wi-Fi gratis", "Estacionamiento gratis", "Restaurante", "Bar", "Recepción 24 horas", "Aire acondicionado"].map((name) => ({
+  priceRange: "UYU 6.116 – 8.970",
+  amenityFeature: ["Wi-Fi gratis", "Estacionamiento gratis", "Restaurante", "Bar", "Recepción 24 horas", "Aire acondicionado"].map((name) => ({
     "@type": "LocationFeatureSpecification",
     name,
     value: true,

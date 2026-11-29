@@ -5,6 +5,7 @@ import { useState } from "react";
 import { useLang } from "@/i18n/LangProvider";
 import { useData } from "@/lib/store";
 import type { RoomId } from "@/lib/types";
+import { money } from "@/lib/pricing";
 import { openBooking } from "./ReserveButton";
 
 import panoramica from "../../public/photos/vista-panoramica.jpg";
@@ -12,18 +13,17 @@ import ventanal from "../../public/photos/habitacion-ventanal.jpg";
 import livingMar from "../../public/photos/living-deck-mar.jpg";
 import camas from "../../public/photos/habitacion-camas.jpg";
 import playa from "../../public/photos/playa-del-barco.jpg";
-import porches from "../../public/photos/fachada-porches.jpg";
 
 /** Frente: el entorno; dorso: la habitación. */
 const PAIRS: Record<RoomId, [StaticImageData, StaticImageData]> = {
   doble: [panoramica, ventanal],
   triple: [livingMar, camas],
-  cuadruple: [playa, porches],
+  apto: [playa, camas],
 };
 
 /** "Elegí tu habitación": columnas que se expanden al hover y tarjetas que giran (3D) para ver la habitación. */
 export function Chronicle() {
-  const { d } = useLang();
+  const { d, lang } = useLang();
   const c = d;
   const data = useData();
   const [flipped, setFlipped] = useState<Record<string, boolean>>({});
@@ -60,7 +60,7 @@ export function Chronicle() {
                     <span className="gallery-face__n">{String(i + 1).padStart(2, "0")}</span>
                     <h3 className="gallery-face__name">{d.rooms.names[r.id]}</h3>
                     <p className="gallery-face__meta">
-                      {c.chronicle.guests(r.capacity)} · {c.chronicle.rate.toLowerCase()} USD {r.rate} {c.roomsCh.night}
+                      {c.chronicle.guests(r.capacity)} · {c.chronicle.rate.toLowerCase()} {money(r.rate, lang)} {c.roomsCh.night}
                     </p>
                   </div>
                 </div>
@@ -72,8 +72,8 @@ export function Chronicle() {
                     <dl className="gallery-face__specs">
                       <div><dt>{c.chronicle.type}</dt><dd>{d.rooms.beds[r.id]}</dd></div>
                       <div><dt>{c.chronicle.guestsLabel}</dt><dd>{c.chronicle.guests(r.capacity)}</dd></div>
-                      <div><dt>{c.chronicle.rate}</dt><dd>USD {r.rate} {c.roomsCh.night}</dd></div>
-                      <div><dt>{c.chronicle.breakfast}</dt><dd>{c.chronicle.included}</dd></div>
+                      <div><dt>{c.chronicle.rate}</dt><dd>{money(r.rate, lang)} {c.roomsCh.night}</dd></div>
+                      <div><dt>{c.chronicle.policyLabel}</dt><dd>{c.chronicle.policy}</dd></div>
                     </dl>
                     <button type="button" className="gallery-face__book" onClick={() => openBooking(r.id)} tabIndex={isFlipped ? 0 : -1}>
                       {c.chronicle.book}

@@ -1,5 +1,5 @@
 import { diffNights } from "./dates";
-import type { Room } from "./types";
+import type { Lang, Room } from "./types";
 
 export type Quote = { nights: number; total: number };
 
@@ -9,4 +9,5 @@ export function quote(room: Room, checkIn: string, checkOut: string): Quote {
   return { nights, total: nights * room.rate };
 }
 
-export const money = (n: number) => `USD ${n.toLocaleString("en-US")}`;
+/** Precio en pesos uruguayos con el separador de miles de cada idioma (UYU 6.116 / UYU 6,116). */
+export const money = (n: number, lang: Lang = "es") => `UYU ${n.toLocaleString(lang === "en" ? "en-US" : "es-UY")}`;

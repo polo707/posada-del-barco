@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useLang } from "@/i18n/LangProvider";
+import logo from "../../public/logo.png";
 import { LANGS } from "@/i18n/dict";
 import { SmoothScroll, scrollToHash } from "@/components/motion/SmoothScroll";
 import { useCine } from "./scroll";
@@ -17,7 +19,7 @@ export function SiteHeader() {
       <SmoothScroll />
       <header className={`site-header${scrolled ? " is-scrolled" : ""} site-header--${tone}`}>
         <a href="#top" className="site-header__mark" aria-label="Posada del Barco">
-          <span className="site-header__seal" aria-hidden="true">B</span>
+          <Image src={logo} alt="" width={44} height={44} className="site-header__logo" priority />
           <span className="site-header__name"><span className="site-header__name-a">Posada </span>del Barco</span>
           <span className="site-header__place">La Pedrera</span>
         </a>

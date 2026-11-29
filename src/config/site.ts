@@ -14,7 +14,7 @@ export const FACEBOOK_URL = "https://www.facebook.com/posadadelbarcolapedrera/";
 
 export const SITE_NAME = "Posada del Barco";
 export const SITE_URL = "https://posadadelbarco-lapedrera.vercel.app";
-export const CURRENCY = "USD";
+export const CURRENCY = "UYU";
 
 export const LANG_KEY = "pdb.lang";
 

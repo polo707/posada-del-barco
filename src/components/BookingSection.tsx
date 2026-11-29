@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { useReducedMotion } from "framer-motion";
 import { useLang } from "@/i18n/LangProvider";
 import { useData } from "@/lib/store";
-import { quote } from "@/lib/pricing";
+import { money, quote } from "@/lib/pricing";
 import { makeCode, requestMessage, waLink } from "@/lib/booking";
 import { formatDate } from "@/lib/dates";
 import { useMounted } from "@/lib/useMounted";
@@ -181,7 +181,7 @@ export function BookingSection() {
                 <div><dt>{d.book.guests}</dt><dd className="num">{done.guests}</dd></div>
                 <div><dt>{d.book.checkIn}</dt><dd className="num">{fmt(done.checkIn)}</dd></div>
                 <div><dt>{d.book.checkOut}</dt><dd className="num">{fmt(done.checkOut)}</dd></div>
-                <div className="ticket__strong"><dt>{d.totalLabel}</dt><dd className="num">USD {done.estimate}</dd></div>
+                <div className="ticket__strong"><dt>{d.totalLabel}</dt><dd className="num">{money(done.estimate, lang)}</dd></div>
               </dl>
             </div>
             <div className="ticket__stub">
@@ -254,7 +254,7 @@ export function BookingSection() {
                               <span className="ccard__meta">{d.rooms.capacity(r.capacity)}</span>
                             </span>
                             <span className="ccard__price">
-                              <span className="ccard__amount num">USD {r.rate}</span>
+                              <span className="ccard__amount num">{money(r.rate, lang)}</span>
                               <span className="ccard__per">{d.rooms.perNight}</span>
                             </span>
                             <span className="ccard__mark" aria-hidden="true"><CheckIcon /></span>
@@ -370,13 +370,13 @@ export function BookingSection() {
                   <div className="bsum__total">
                     <span className="bsum__label">{d.totalLabel}</span>
                     <p className="bsum__figure" aria-hidden="true">
-                      <span className="bsum__cur">USD</span>
-                      <Tween value={q.total} reduce={!!reduce} />
+                      <span className="bsum__cur">UYU</span>
+                      <Tween value={q.total} reduce={!!reduce} locale={lang === "en" ? "en-US" : "es-UY"} />
                     </p>
                   </div>
                   <dl className="sum__rows bsum__rows">
                     <div><dt>{d.book.nightsLabel}</dt><dd className="num">{q.nights}</dd></div>
-                    <div><dt>{d.book.rateLabel}</dt><dd className="num">USD {room.rate}</dd></div>
+                    <div><dt>{d.book.rateLabel}</dt><dd className="num">{money(room.rate, lang)}</dd></div>
                   </dl>
                   <p className="bsum__estimate">{d.estimateNote}</p>
                 </>
@@ -418,7 +418,7 @@ export function BookingSection() {
               </button>
 
               <p className="visually-hidden" aria-live="polite">
-                {q ? `${d.totalLabel}: USD ${q.total}. ` : ""}
+                {q ? `${d.totalLabel}: ${money(q.total, lang)}. ` : ""}
                 {phase === "saving" ? d.saving : phase === "saved" ? d.saved : ""}
               </p>
             </aside>
@@ -430,7 +430,7 @@ export function BookingSection() {
 }
 
 /** Cifra que se desliza suavemente hasta el nuevo valor (instantánea con movimiento reducido). */
-function Tween({ value, reduce }: { value: number; reduce: boolean }) {
+function Tween({ value, reduce, locale }: { value: number; reduce: boolean; locale: string }) {
   const [shown, setShown] = useState(value);
   const shownRef = useRef(value);
 
@@ -458,7 +458,7 @@ function Tween({ value, reduce }: { value: number; reduce: boolean }) {
     return () => cancelAnimationFrame(raf);
   }, [value, reduce]);
 
-  return <span className="bsum__amount">{shown}</span>;
+  return <span className="bsum__amount">{shown.toLocaleString(locale)}</span>;
 }
 
 function CheckIcon() {

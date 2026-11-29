@@ -1,5 +1,6 @@
 import { WHATSAPP_NUMBER } from "@/config/site";
 import { formatDate } from "./dates";
+import { money } from "./pricing";
 import { t } from "@/i18n/dict";
 import type { Lang, Request } from "./types";
 
@@ -26,7 +27,7 @@ export function requestMessage(r: Request, lang: Lang): string {
     `${L.room}: ${D.rooms.names[r.roomId]}`,
     `${L.dates}: ${d(r.checkIn)} → ${d(r.checkOut)}`,
     `${L.guests}: ${r.guests}`,
-    `${L.estimate}: USD ${r.estimate}`,
+    `${L.estimate}: ${money(r.estimate, lang)}`,
     "",
     L.outro,
   ].join("\n");

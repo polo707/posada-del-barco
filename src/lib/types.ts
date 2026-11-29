@@ -1,12 +1,12 @@
 export type Lang = "es" | "en" | "pt";
 
-export type RoomId = "doble" | "triple" | "cuadruple";
+export type RoomId = "doble" | "triple" | "apto";
 
 export type Room = {
   id: RoomId;
   /** Huéspedes máximos */
   capacity: number;
-  /** Tarifa de referencia por noche con desayuno (USD) */
+  /** Tarifa de venta directa por noche, sin comidas (UYU) */
   rate: number;
   /** Foto (ruta pública) */
   photo: string;
