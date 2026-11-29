@@ -15,7 +15,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@type": "Hotel",
   name: "Posada del Barco",
-  description: "Posada frente al mar con 19 habitaciones, restaurante, bar La Tasca y espacio para eventos, a una cuadra de Playa del Barco en La Pedrera, Rocha.",
+  description: "Hotel en La Pedrera, Rocha, Uruguay: 19 habitaciones a una cuadra de Playa del Barco, deck con vista al mar, restaurante, bar La Tasca y eventos.",
   url: SITE_URL,
   image: `${SITE_URL}/og.jpg`,
   logo: `${SITE_URL}/logo.png`,

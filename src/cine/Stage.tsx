@@ -58,11 +58,6 @@ export function Stage() {
                 />
               </div>
             )}
-            {i === 0 && (
-              <p className="scene-wordmark">
-                <span>Posada</span> <span>del Barco</span>
-              </p>
-            )}
             {s.depth && desktop && i <= reach && (
               <div className="depth">
                 <Image src={s.img} alt="" fill sizes="60vw" quality={45} fetchPriority="low" />

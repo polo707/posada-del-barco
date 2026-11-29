@@ -20,9 +20,8 @@ export function Chapters() {
         <div className="copy-frame">
           <div className="copy-frame__inner hero-copy" key={lang}>
             <h1 id="hero-title" className="hero-title">
-              <span className="hero-title__line">{c.hero.a}</span>
-              <span className="visually-hidden"> {c.hero.script} </span>
-              <svg className="calligraphy" viewBox="0 0 650 158" role="presentation" aria-hidden="true">
+              <span className="hero-title__line">{c.hero.a}</span>{" "}
+              <svg className={`calligraphy${glyphs.length > 8 ? " calligraphy--long" : ""}`} viewBox="0 0 650 158" role="img" aria-label={c.hero.script}>
                 <text x="6" y="112" className="calligraphy__text">
                   {glyphs.map((g, i) => (
                     <tspan key={i} style={{ "--glyph": i } as React.CSSProperties}>
@@ -31,7 +30,7 @@ export function Chapters() {
                   ))}
                 </text>
                 <path className="calligraphy__swash" d="M318 136 C384 150 450 144 486 126 C514 112 500 98 482 110 C464 123 500 146 552 135 C590 127 618 119 646 117" />
-              </svg>
+              </svg>{" "}
               <span className="hero-title__line hero-title__line--b">{c.hero.b}</span>
             </h1>
             <p className="hero-copy__sub">{c.hero.sub}</p>

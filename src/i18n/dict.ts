@@ -6,9 +6,8 @@ import type { Lang, RoomId, Settings } from "@/lib/types";
  */
 const es = {
   meta: {
-    title: "Posada del Barco · Hotel frente al mar en La Pedrera, Rocha",
-    description:
-      "Posada del Barco: 19 habitaciones a una cuadra de Playa del Barco, en La Pedrera, Rocha. Desayuno casero frente al mar, restaurante, bar La Tasca y eventos. Reservá directo por WhatsApp.",
+    title: "Hotel en La Pedrera con vista al mar | Posada del Barco",
+    description: "Hotel en La Pedrera a 1 cuadra de Playa del Barco. Deck con vista al mar, restaurante y bar. Reservá directo: cancelación gratis y pagás en la posada.",
   },
   nav: {
     location: "Ubicación",
@@ -28,10 +27,10 @@ const es = {
   discover: "Descubrir",
   rail: ["Llegada", "Ubicación", "Habitaciones", "La casa", "Noche", "Elegí", "Un día", "La posada", "Galería", "Eventos", "Opiniones", "Llegar"],
   hero: {
-    a: "Despertá frente",
-    script: "al mar",
-    b: "en La Pedrera",
-    sub: "Posada con 19 habitaciones a una cuadra de Playa del Barco. Desayuno casero en el deck, restaurante y bar propios. Reservá directo: cancelación gratuita y pagás en la posada.",
+    a: "Tu hotel en",
+    script: "La Pedrera",
+    b: "a una cuadra del mar",
+    sub: "19 habitaciones a una cuadra de Playa del Barco. Reservá directo: cancelación gratis y pagás en la posada.",
     rating: "4,2 en Google · 139 reseñas",
   },
   ubic: {
@@ -316,9 +315,8 @@ export type Dict = typeof es;
 
 const en: Dict = {
   meta: {
-    title: "Posada del Barco · Seafront hotel in La Pedrera, Rocha",
-    description:
-      "Posada del Barco: 19 rooms one block from Playa del Barco, in La Pedrera, Rocha. Homemade breakfast facing the sea, restaurant, La Tasca bar and events. Book direct via WhatsApp.",
+    title: "Hotel in La Pedrera, Uruguay | Posada del Barco",
+    description: "Beach hotel in La Pedrera, Uruguay, one block from Playa del Barco. Ocean-view deck, restaurant and bar. Book direct: free cancellation, pay at the hotel.",
   },
   nav: {
     location: "Location",
@@ -338,10 +336,10 @@ const en: Dict = {
   discover: "Discover",
   rail: ["Arrival", "Location", "Rooms", "The house", "Night", "Choose", "A day", "The inn", "Gallery", "Events", "Reviews", "Getting here"],
   hero: {
-    a: "Wake up facing",
-    script: "the sea",
-    b: "in La Pedrera",
-    sub: "A 19-room inn one block from Playa del Barco. Homemade breakfast on the deck, plus our own restaurant and bar. Book direct: free cancellation and pay at the inn.",
+    a: "Beach hotel in",
+    script: "La Pedrera",
+    b: "steps from the sea",
+    sub: "19 rooms one block from Playa del Barco. Book direct: free cancellation and pay at the inn.",
     rating: "4.2 on Google · 139 reviews",
   },
   ubic: {
@@ -624,9 +622,8 @@ const en: Dict = {
 
 const pt: Dict = {
   meta: {
-    title: "Posada del Barco · Hotel à beira-mar em La Pedrera",
-    description:
-      "Posada del Barco: 19 quartos a uma quadra da Playa del Barco, em La Pedrera, Rocha. Café da manhã caseiro de frente para o mar, restaurante, bar La Tasca e eventos. Reserve direto pelo WhatsApp.",
+    title: "Pousada em La Pedrera, Uruguai | Posada del Barco",
+    description: "Pousada em La Pedrera, Uruguai, a uma quadra da Playa del Barco. Deck com vista para o mar, restaurante e bar. Reserve direto: cancelamento grátis.",
   },
   nav: {
     location: "Localização",
@@ -646,10 +643,10 @@ const pt: Dict = {
   discover: "Descobrir",
   rail: ["Chegada", "Localização", "Quartos", "A casa", "Noite", "Escolha", "Um dia", "A pousada", "Galeria", "Eventos", "Avaliações", "Chegar"],
   hero: {
-    a: "Acorde de frente",
-    script: "para o mar",
-    b: "em La Pedrera",
-    sub: "Pousada com 19 quartos a uma quadra da Playa del Barco. Café da manhã caseiro no deck, restaurante e bar próprios. Reserve direto: cancelamento grátis e pagamento na pousada.",
+    a: "Sua pousada em",
+    script: "La Pedrera",
+    b: "a uma quadra do mar",
+    sub: "19 quartos a uma quadra da Playa del Barco. Reserve direto: cancelamento grátis e pague na pousada.",
     rating: "4,2 no Google · 139 avaliações",
   },
   ubic: {
