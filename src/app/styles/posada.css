@@ -14,7 +14,6 @@
 .sx-kicker {
   margin-bottom: var(--space-md); font: 600 11px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--color-muted);
 }
-#eventos .sx-pets__title { font-size: var(--text-section); max-width: 16ch; line-height: 1.04; }
 .sx-pets__zoom--wide img { object-position: 40% 50%; }
 
 /* Opiniones */
@@ -80,5 +79,6 @@
   .site-header__seal { width: 32px; height: 32px; font-size: 22px; }
   .reserve-button__label { white-space: nowrap; }
   .hero-copy__actions .reserve-button { letter-spacing: .1em; padding-left: 20px; }
+  .hero-copy__rating { white-space: nowrap; letter-spacing: .08em; font-size: 11px; }
 }
 @media (max-width: 370px) { .site-header__lang button { min-width: 26px; } }

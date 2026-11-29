@@ -18,7 +18,7 @@ export const CURRENCY = "USD";
 
 export const LANG_KEY = "pdb.lang";
 
-/** Google Maps: búsqueda por nombre (botón) y mapa embebido sin API key. */
+/** Google Maps por coordenadas (botón) y mapa embebido sin API key. */
 export const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=-34.5926819,-54.1233596";
 export const GEO = { lat: -34.5926819, lng: -54.1233596 };
 export const MAPS_EMBED = "https://www.google.com/maps?q=-34.5926819,-54.1233596&z=16&output=embed";
